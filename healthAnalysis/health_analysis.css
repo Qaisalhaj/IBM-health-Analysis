@@ -1,0 +1,301 @@
+/* ===========================
+   GLOBAL
+=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #eef4ff;
+  min-height: 100vh;
+  padding-bottom: 40px;
+  color: #222;
+  animation: fadePage 0.6s ease-in-out;
+}
+
+/* Page fade */
+@keyframes fadePage {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ===========================
+   NAVBAR - GLASS EFFECT
+=========================== */
+nav {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(10px);
+  padding: 18px 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+  border-bottom: 1px solid rgba(255,255,255,0.4);
+}
+
+nav h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #204ecf;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: #1e3faa;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #0b1f66;
+}
+
+/* Search bar */
+#conditionInput {
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: 2px solid #cbd8ff;
+  outline: none;
+  width: 200px;
+  transition: 0.3s;
+}
+
+#conditionInput:focus {
+  border-color: #4d7bff;
+  box-shadow: 0 0 8px rgba(77,123,255,0.3);
+}
+
+/* Search Button */
+#btnSearch {
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #4c6fff, #1a3fd1);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+#btnSearch:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(50,60,160,0.3);
+}
+
+/* ===========================
+   MAIN LAYOUT
+=========================== */
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+/* ===========================
+   FORM CARD (NEUMORPHIC)
+=========================== */
+.analysisForm {
+  background: #ffffff;
+  padding: 30px;
+  width: 400px;
+  border-radius: 20px;
+  box-shadow: 8px 8px 20px #d1d9e6,
+              -8px -8px 20px #ffffff;
+  animation: floatUp 0.6s ease;
+}
+
+/* Float animation */
+@keyframes floatUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.analysisForm h1 {
+  text-align: center;
+  color: #1c3bb0;
+  margin-bottom: 12px;
+}
+.analysisForm h2 {
+  margin-top: 18px;
+  color: #2c4fd1;
+}
+
+.analysisForm div {
+  margin-bottom: 15px;
+}
+
+.analysisForm input,
+.analysisForm select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 14px;
+  border: 2px solid #d6e0ff;
+  transition: 0.25s;
+}
+
+.analysisForm input:focus,
+.analysisForm select:focus {
+  border-color: #4d7bff;
+}
+
+/* Button */
+#addPatient {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #5e7dff, #1f3fd4);
+  color: white;
+  border: none;
+  border-radius: 14px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#addPatient:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(80,94,220,0.3);
+}
+
+/* ===========================
+   REPORT BOX
+=========================== */
+#report {
+  margin-top: 20px;
+  background: #f0f4ff;
+  padding: 20px;
+  border-radius: 14px;
+  border-left: 5px solid #324fd6;
+  animation: fadeSlide 0.5s ease;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateX(-10px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* ===========================
+   SEARCH RESULT PANEL
+=========================== */
+.searchCondition {
+  width: 360px;
+}
+
+#result {
+  background: rgba(255,255,255,0.9);
+  padding: 22px;
+  border-radius: 20px;
+  box-shadow: 8px 8px 20px #d1d9e6,
+              -8px -8px 20px #ffffff;
+  animation: floatUp 0.7s ease;
+}
+
+#result img {
+  width: 100%;
+  margin: 15px 0;
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+#result img:hover {
+  transform: scale(1.03);
+}
+
+/* Plant smooth hover for text */
+#result p, h2 {
+  animation: fadeSlide 0.4s ease;
+}
+ /* ===========================
+   CONTACT PAGE CARD - MATCHED THEME
+=========================== */
+
+#contactForm {
+  background: #ffffff;
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 22px;
+
+  /* Neumorphism shadow */
+  box-shadow: 8px 8px 20px #d1d9e6,
+              -8px -8px 20px #ffffff;
+
+  animation: floatUp 0.7s ease;
+}
+
+#contactForm div {
+  text-align: left;
+}
+
+#contactForm label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #1c3bb0;
+}
+
+#contactForm input,
+#contactForm textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 14px;
+  border: 2px solid #d6e0ff;
+  font-size: 15px;
+  outline: none;
+  transition: 0.25s;
+  background: #f9fbff;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+  border-color: #4d7bff;
+  box-shadow: 0 0 8px rgba(77,123,255,0.25);
+}
+
+/* Contact Submit Button */
+#contactForm button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: linear-gradient(135deg, #5e7dff, #1f3fd4);
+  color: white;
+  border: none;
+  border-radius: 14px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.35s;
+}
+
+#contactForm button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 18px rgba(80,94,220,0.35);
+}
+
+/* Page titles */
+body h1 {
+  margin-top: 25px;
+  font-size: 30px;
+  color: #1c3bb0;
+  animation: fadeSlide 0.6s ease;
+}
+
+body p {
+  color: #3f4e7a;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* Reuse the animation from main theme */
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
